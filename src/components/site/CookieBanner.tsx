@@ -75,10 +75,11 @@ export function CookieBanner({ initial }: { initial: Consent | null }) {
               We use cookies
             </p>
             <p className="text-body-sm text-soft-white">
-              Some are needed to keep you signed in. With your consent, we also
-              use analytics and marketing cookies to improve ReachRadar.
-              <br className="hidden md:block" /> You can change your mind at any
-              time in the Cookie policy.
+              We only use the cookies needed to keep you signed in. We
+              don&apos;t use analytics or marketing cookies, and we&apos;ll ask
+              before we ever do.
+              <br className="hidden md:block" /> You can review your choices at
+              any time in the Cookie policy.
             </p>
           </div>
         </div>

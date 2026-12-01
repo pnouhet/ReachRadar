@@ -3,10 +3,10 @@ import type { LegalDoc } from "./types";
 export const cookies: LegalDoc = {
   slug: "cookies",
   title: "Cookie policy",
-  updated: "October 3, 2026",
-  readMinutes: 4,
+  updated: "December 1, 2026",
+  readMinutes: 3,
   intro:
-    "Cookies help ReachRadar work and help us understand how it's used. Only the necessary ones are on by default. Everything else is your choice.",
+    "ReachRadar only uses the cookies it needs to sign you in and remember your cookie choices. We don't use analytics or advertising cookies today.",
   asideTitle: "Questions about cookies?",
   asideEmail: "privacy@reachradar.com",
   sections: [
@@ -16,40 +16,53 @@ export const cookies: LegalDoc = {
       blocks: [
         {
           kind: "p",
-          text: "Cookies are small files stored by your browser. Some are essential to sign you in and keep your account secure. Others measure audience or personalise ads, and we only use those if you say yes.",
+          text: "Cookies are small files stored by your browser. Some are essential to sign you in and keep your account secure. Others measure audience or personalise ads. Those need your consent, and we don't use any of them at the moment.",
         },
       ],
-    },
-    {
-      id: "preferences",
-      title: "Your preferences",
-      blocks: [{ kind: "preferences" }],
     },
     {
       id: "cookies-we-use",
       title: "Cookies we use",
       blocks: [
         {
+          kind: "p",
+          text: "All the cookies below are strictly necessary. They are set by ReachRadar on reachradar.com, are never used to track you on other sites, and don't need your consent.",
+        },
+        {
           kind: "table",
           head: ["Name", "Provider", "Purpose", "Duration"],
           rows: [
-            ["rr_session", "ReachRadar", "Keeps you signed in", "Session"],
+            [
+              "sb-…-auth-token",
+              "ReachRadar (via Supabase)",
+              "Keeps you signed in. It may be split into several parts (.0, .1) when it is large.",
+              "Until you sign out, 400 days max",
+            ],
+            [
+              "sb-…-auth-token-code-verifier",
+              "ReachRadar (via Supabase)",
+              "Secures the link we email you to confirm your account or reset your password.",
+              "Until the link is used",
+            ],
             [
               "rr_consent",
               "ReachRadar",
               "Stores your cookie choices",
               "6 months",
             ],
-            [
-              "__stripe_mid",
-              "Stripe",
-              "Payment fraud prevention (necessary)",
-              "1 year",
-            ],
-            ["_pk_id", "Matomo", "Anonymous audience measurement", "13 months"],
-            ["_fbp", "Meta", "Ad measurement (marketing)", "3 months"],
           ],
         },
+      ],
+    },
+    {
+      id: "preferences",
+      title: "Your preferences",
+      blocks: [
+        {
+          kind: "p",
+          text: "No analytics or marketing cookies are set today, whatever you choose. If we add any, we will list them here first, and they will only be set if you turn them on below.",
+        },
+        { kind: "preferences" },
       ],
     },
     {
@@ -58,7 +71,7 @@ export const cookies: LegalDoc = {
       blocks: [
         {
           kind: "p",
-          text: "Stripe, Matomo and Meta set some of these cookies. Their own policies apply. Marketing cookies are only set after you accept them, and you can withdraw consent here at any time.",
+          text: "ReachRadar doesn't set any third-party cookies. Supabase, our authentication provider, processes the sign-in cookies above on our behalf, under our instructions.",
         },
       ],
     },

@@ -30,8 +30,8 @@ export function CookiePreferences({ initial }: { initial: Consent | null }) {
           <div className="flex min-w-0 flex-1 flex-col gap-1">
             <p className={ROW_TITLE}>Strictly necessary</p>
             <p className="text-body-sm text-soft-white">
-              Sign-in, security, payment fraud prevention and your cookie
-              choices. The site can&apos;t work without them.
+              Sign-in, account security and your cookie choices. The site
+              can&apos;t work without them.
             </p>
           </div>
           <p className="text-label-strong uppercase text-success [text-box:trim-both_cap_alphabetic]">
